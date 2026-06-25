@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-sand: #F4F1EC;
+  --color-cream: #FBFAF7;
+  --color-sage: #6B7F6B;
+  --color-sage-light: #8FA28F;
+  --color-sage-dark: #4F5E4F;
+  --color-charcoal: #2E2A25;
+  --color-charcoal-muted: #6B655D;
+  --color-border-subtle: #E5E0D8;
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-charcoal);
+  background-color: var(--color-sand);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-serif);
+}
+
+/* Custom react-day-picker calm sage & sand skin */
+.rdp {
+  --rdp-cell-size: 42px !important;
+  --rdp-accent-color: #6B7F6B !important;
+  --rdp-background-color: #EAE5DC !important;
+  --rdp-margin: 0 !important;
+  font-family: var(--font-sans) !important;
+}
+
+.rdp-months {
+  justify-content: center;
+}
+
+.rdp-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 1rem 0.5rem;
+}
+
+.rdp-caption_label {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #2E2A25;
+}
+
+.rdp-nav_button {
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FBFAF7;
+  border: 1px solid #E5E0D8;
+  color: #2E2A25;
+  transition: all 0.2s ease;
+}
+
+.rdp-nav_button:hover {
+  background: #6B7F6B;
+  color: #FBFAF7;
+  border-color: #6B7F6B;
+}
+
+.rdp-head_cell {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6B655D;
+  padding-bottom: 0.5rem;
+}
+
+.rdp-day {
+  border-radius: 9999px !important;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: all 0.2s ease;
+}
+
+.rdp-day_selected {
+  background-color: #6B7F6B !important;
+  color: #FBFAF7 !important;
+  font-weight: 600 !important;
+}
+
+.rdp-day_today {
+  font-weight: 700;
+  color: #6B7F6B;
+}
+
+.rdp-day:hover:not(.rdp-day_selected):not(.rdp-day_disabled) {
+  background-color: #EAE5DC !important;
+  color: #2E2A25 !important;
+}
+
+.rdp-day_disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Custom scrollbar for calm feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CFC5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6B7F6B;
+}
