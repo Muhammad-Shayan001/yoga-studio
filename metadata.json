@@ -1,0 +1,6 @@
+{
+  "name": "Soma Yoga Studio",
+  "description": "A serene, mindful yoga studio website with class schedules, instructor bios, and an integrated booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
